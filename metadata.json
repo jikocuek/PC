@@ -1,0 +1,6 @@
+{
+  "name": "Warnet Life",
+  "description": "Game simulasi bisnis warnet 3D OpenGL ES dengan NPC hidup, ekonomi lengkap, 5 chapter quest, audio prosedural, dan sistem save JSON oleh JIKO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

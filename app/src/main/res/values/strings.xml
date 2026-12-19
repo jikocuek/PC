@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Warnet Life</string>
+    <string name="game_subtitle">SIMULASI BISNIS 3D</string>
+    <string name="developer_credit">Developed by JIKO</string>
+    <string name="menu_new_game">Game Baru</string>
+    <string name="menu_continue">Lanjutkan</string>
+    <string name="menu_settings">Pengaturan</string>
+    <string name="menu_shop">Toko</string>
+    <string name="menu_inventory">Inventaris</string>
+    <string name="menu_quest">Quest</string>
+    <string name="menu_staff">Pegawai</string>
+    <string name="menu_pc">Kelola PC</string>
+    <string name="menu_map">Peta</string>
+    <string name="menu_save_load">Simpan / Muat</string>
+    <string name="action_interact">Interaksi</string>
+    <string name="action_jump">Lompat</string>
+    <string name="action_sprint">Lari</string>
+    <string name="action_camera">Kamera</string>
+    <string name="cd_joystick">Kontrol Gerak Karakter</string>
+    <string name="cd_camera_toggle">Ganti Mode Kamera Pertama atau Ketiga</string>
+    <string name="cd_menu_button">Buka Menu Utama Warnet</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_hero_banner">Suasana Warnet Life 3D di malam hari</string>
+    <string name="cd_debug_panel">Buka Panel Debug Grafis</string>
+</resources>
